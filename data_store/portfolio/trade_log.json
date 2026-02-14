@@ -1,0 +1,22 @@
+[
+  {
+    "timestamp": "2026-02-14T01:48:38.335195",
+    "event": "ENTRY",
+    "position_id": "TATAELXSI_2026-02-14_0000",
+    "symbol": "TATAELXSI",
+    "entry_price": 6550.0,
+    "sl_price": 6420.0,
+    "quantity": 19,
+    "reason": "ORB+RVOL"
+  },
+  {
+    "timestamp": "2026-02-14T01:48:49.391475",
+    "event": "EXIT",
+    "position_id": "TATAELXSI_2026-02-14_0000",
+    "symbol": "TATAELXSI",
+    "exit_price": 6600.0,
+    "reason": "manual_close",
+    "pnl": 950.0,
+    "pnl_pct": 0.7633587786259541
+  }
+]

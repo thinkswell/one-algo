@@ -1,0 +1,31 @@
+{
+  "portfolio_value": 1000000,
+  "last_saved": "2026-02-14T01:48:53.609494",
+  "open_positions": [],
+  "closed_positions": [
+    {
+      "symbol": "TATAELXSI",
+      "exchange": "NSE",
+      "position_id": "TATAELXSI_2026-02-14_0000",
+      "entry_price": 6550.0,
+      "entry_date": "2026-02-14",
+      "entry_time": "01:48:38",
+      "entry_reason": "ORB+RVOL",
+      "quantity": 19,
+      "sl_price": 6420.0,
+      "original_sl": 6420.0,
+      "status": "closed",
+      "sold_half": false,
+      "highest_since_entry": 6550.0,
+      "current_price": 6550.0,
+      "current_pnl": 0.0,
+      "current_pnl_pct": 0.0,
+      "last_checked": "",
+      "days_held": 0,
+      "exit_price": 6600.0,
+      "exit_date": "2026-02-14",
+      "exit_reason": "manual_close",
+      "realized_pnl": 950.0
+    }
+  ]
+}
