@@ -1,0 +1,2 @@
+# Ignore nested openalgo repo’s .git so one-algo tracks openalgo as files, not a full clone
+openalgo/.git
